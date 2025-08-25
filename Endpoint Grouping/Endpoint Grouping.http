@@ -1,0 +1,6 @@
+@Endpoint_Grouping_HostAddress = http://localhost:5051
+
+GET {{Endpoint_Grouping_HostAddress}}/
+Accept: application/json
+
+###
